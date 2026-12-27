@@ -9,6 +9,7 @@ authors:
     affiliation: "Universitas Muhammadiyah Prof. DR. HAMKA (UHAMKA)"
 repository-code: "https://github.com/Goldcode1618/amd-heterogeneous-ai-lab"
 license: "Apache-2.0"
+doi: "10.5281/zenodo.25689433"
 keywords:
   - "AMD Ryzen AI"
   - "XDNA 1 NPU"
